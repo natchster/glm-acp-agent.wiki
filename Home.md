@@ -13,3 +13,16 @@ Current plans, in addition to incoming PRs and supporting new GLM models, are:
 ## Release cadence
 
 Releases are planned come every 2-3 features or about weekly if there are new features to release.
+
+
+## ACP protocol and IDE parity
+
+- Stable ACP features are targeted, with priority for more popular/widely adopted features
+- Stable IDE-specific extenstions are considered for main IDEs using this implementation (T3 Code, Zed, JetBrains IDEs)
+- Experimental ACP/IDE features are cautionally accepted as contributions and may sometimes be implemented, but are of lesser priority than the above
+
+
+
+
+
+
